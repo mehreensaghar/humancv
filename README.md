@@ -1,6 +1,6 @@
-<h1 align="center">🌿 HumanCV</h1>
+<h1 align="center">HumanCV</h1>
 
-<p align="center"><b>ATS-ready CVs and cover letters, made in Claude. Edit them endlessly. No AI slop.</b></p>
+<p align="center"><i>ATS-ready CVs and cover letters, made in Claude. Edit them endlessly. No AI slop.</i></p>
 
 <p align="center">
   <a href="https://github.com/mehreensaghar/humancv/releases"><img src="https://img.shields.io/badge/version-1.0.0-87A96B?style=for-the-badge" alt="version 1.0.0"></a>
@@ -18,22 +18,22 @@ lets you <b>edit it as many times as you want</b> just by asking, and <b>blocks 
 </p>
 
 <p align="center">
-  <a href="#-quick-start"><b>Quick start</b></a> ·
-  <a href="#-see-it"><b>Samples</b></a> ·
-  <a href="#-talk-to-it"><b>Prompts</b></a> ·
-  <a href="#-styles"><b>Styles</b></a> ·
-  <a href="#-how-it-works"><b>How it works</b></a>
+  <a href="#quick-start"><b>Quick start</b></a> ·
+  <a href="#see-it"><b>Samples</b></a> ·
+  <a href="#talk-to-it"><b>Prompts</b></a> ·
+  <a href="#styles"><b>Styles</b></a> ·
+  <a href="#how-it-works"><b>How it works</b></a>
 </p>
 
 ---
 
-## 🌸 Why HumanCV
+## Why HumanCV
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 😩 The usual way
+### The usual way
 - Pay a resume site, re-export every time
 - Fix spacing and fonts by hand after every change
 - *"Results-driven team player who spearheaded synergies"*
@@ -43,7 +43,7 @@ lets you <b>edit it as many times as you want</b> just by asking, and <b>blocks 
 </td>
 <td width="50%" valign="top">
 
-### ✅ With HumanCV
+### With HumanCV
 - Free, inside the Claude you already use
 - Ask in plain words; get a clean PDF back
 - ~100 AI-tell words and patterns blocked automatically
@@ -56,7 +56,7 @@ lets you <b>edit it as many times as you want</b> just by asking, and <b>blocks 
 
 ---
 
-## 🌿 Quick start
+## Quick start
 
 1. **Download** [`humancv.skill`](https://github.com/mehreensaghar/humancv/releases/latest) from Releases.
 2. **Add it to Claude**: upload the file as a skill in the Claude app, or copy this folder into your Claude skills directory (Claude Code: `~/.claude/skills/`).
@@ -70,7 +70,7 @@ That's it. You get a designed PDF, an ATS-safe PDF, and (if you ask) a matching 
 
 ---
 
-## 🌸 See it
+## See it
 
 Every sample below was generated from one file, [`examples/sample-content.json`](examples/sample-content.json) (a fictional supply chain analyst). Full PDFs: [`examples/output/`](examples/output/).
 
@@ -81,18 +81,18 @@ Every sample below was generated from one file, [`examples/sample-content.json`]
 | <img src="docs/previews/cv-bold.png" width="260" alt="bold"> | <img src="docs/previews/cv-executive.png" width="260" alt="executive"> | <img src="docs/previews/cv-ats-safe.png" width="260" alt="ats-safe"> |
 
 <details>
-<summary><b>📄 Matching cover letter</b> (click to open)</summary>
+<summary><b>Matching cover letter</b> (click to open)</summary>
 <br>
 <p align="center"><img src="docs/previews/cover-letter-modern.png" width="60%" alt="cover letter"></p>
 </details>
 
 ---
 
-## 🌿 Talk to it
+## Talk to it
 
 Just talk to Claude. These patterns work best:
 
-| 🎯 You want | 🗣️ Say something like |
+| You want | Say something like |
 |---|---|
 | **A new CV** | "Build my CV for a supply chain analyst role in Dubai. Here's my experience: …" |
 | **Tailor to a job** | "Tailor my CV to this job: [paste JD]" + attach your CV |
@@ -115,16 +115,16 @@ Checks: voice CLEAN · ATS PASS · 1 page, 88% full
 
 ---
 
-## 🌸 Styles
+## Styles
 
 | Keyword | Look | Best for |
 |---|---|---|
-| 🏛️ `classic` | Serif, black and charcoal, centred name | Finance, law, government |
-| 🔷 `modern` | Inter, one accent colour | Tech, data, business, HR |
+| `classic` | Serif, black and charcoal, centred name | Finance, law, government |
+| `modern` | Inter, one accent colour | Tech, data, business, HR |
 | ⬜ `minimal` | Greys, labels in a left gutter | Senior roles, consulting, product |
-| 🟧 `bold` | Colour band behind the name | Marketing, sales, media |
-| 👔 `executive` | Serif headings, achievements block, 2 pages | Managers, directors |
-| 🤖 `ats-safe` | Plain single column, black only | Job-portal uploads |
+| `bold` | Colour band behind the name | Marketing, sales, media |
+| `executive` | Serif headings, achievements block, 2 pages | Managers, directors |
+| `ats-safe` | Plain single column, black only | Job-portal uploads |
 
 **Modifiers:** `accent <colour>` · `a4` / `letter` · `1-page` / `2-page` · `photo` (Gulf, Germany) · `sidebar` (modern, bold) · `compact`
 
@@ -133,7 +133,7 @@ Checks: voice CLEAN · ATS PASS · 1 page, 88% full
 
 ---
 
-## 🌿 How it works
+## How it works
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#DCE8D3','primaryTextColor':'#2F3E2A','primaryBorderColor':'#87A96B','lineColor':'#C77A9E','secondaryColor':'#F8DCE8','tertiaryColor':'#F8DCE8'}}}%%
@@ -150,15 +150,15 @@ flowchart LR
 
 | Step | What happens |
 |---|---|
-| 🧭 **Domain packs** | 12 fields (tech, finance, healthcare, sales, trades…) with keywords, credentials, metrics and section order, including Pakistan and Gulf credentials |
-| 📊 **Scoring** | 6 measures (relevance, job-description coverage, impact, format, voice, parse) decide: light tailor, heavy rewrite or rebuild |
-| ✍️ **Voice rules** | Bullet = verb → what → measurable result. No *delve, spearheaded, results-driven*. No invented facts. |
-| 🌍 **Regional norms** | Photo, personal details, paper size, length and spelling for US/UK, EU, Gulf and Pakistan |
-| 🔍 **Self-checks** | `scan_phrases.py` blocks AI-tell words; `ats_check.py` verifies text layer, fonts, contact placement, headings, reading order, page count and fill |
+| **Domain packs** | 12 fields (tech, finance, healthcare, sales, trades…) with keywords, credentials, metrics and section order, including Pakistan and Gulf credentials |
+| **Scoring** | 6 measures (relevance, job-description coverage, impact, format, voice, parse) decide: light tailor, heavy rewrite or rebuild |
+| **Voice rules** | Bullet = verb → what → measurable result. No *delve, spearheaded, results-driven*. No invented facts. |
+| **Regional norms** | Photo, personal details, paper size, length and spelling for US/UK, EU, Gulf and Pakistan |
+| **Self-checks** | `scan_phrases.py` blocks AI-tell words; `ats_check.py` verifies text layer, fonts, contact placement, headings, reading order, page count and fill |
 
 ---
 
-## 🌸 What's inside
+## What's inside
 
 ```
 humancv/
@@ -185,7 +185,7 @@ humancv/
 ```
 
 <details>
-<summary><b>🛠️ Run the scripts yourself</b></summary>
+<summary><b>Run the scripts yourself</b></summary>
 <br>
 
 ```bash
@@ -202,7 +202,7 @@ python scripts/cv_diff.py old.json new.json
 </details>
 
 <details>
-<summary><b>🖼️ Add a sample to this README</b></summary>
+<summary><b>Add a sample to this README</b></summary>
 <br>
 
 1. Render it: `python scripts/render_pdf.py your.json --out examples/output/Name-CV.pdf`
@@ -214,18 +214,18 @@ Use fictional people or fully anonymised CVs only.
 
 ---
 
-## 🌿 Contributing
+## Contributing
 
 The most useful contribution is a **real CV or cover letter that got an interview**. Remove all personal details, then open a PR into `examples/` with the job description (or a summary) and the outcome. New banned phrases, domain packs and regional notes are welcome too.
 
 > [!WARNING]
 > Never commit real names, phone numbers, emails, ID numbers or employer-confidential figures.
 
-## 🌸 Credits
+## Credits
 
 Rules informed by recruiter surveys and guides (Robert Half, Greenhouse, TopResume, Resume Genius, Enhancv, Simplify, Dice), Harvard career-centre guidance, an independent 2026 ATS parsing benchmark, and Indeed's job-title resume guides. All text in this repo is original.
 
-## 🌿 License
+## License
 
 Code and text: **MIT** (see [`LICENSE`](LICENSE)). Fonts: **SIL OFL 1.1** (see [`assets/fonts/OFL.txt`](assets/fonts/OFL.txt)).
 
