@@ -18,6 +18,7 @@ lets you <b>edit it as many times as you want</b> just by asking, and <b>blocks 
 </p>
 
 <p align="center">
+  <a href="#installation"><b>Install</b></a> ·
   <a href="#quick-start"><b>Quick start</b></a> ·
   <a href="#see-it"><b>Samples</b></a> ·
   <a href="#talk-to-it"><b>Prompts</b></a> ·
@@ -56,14 +57,102 @@ lets you <b>edit it as many times as you want</b> just by asking, and <b>blocks 
 
 ---
 
+## Installation
+
+### Option 1: Claude app (claude.ai or desktop)
+
+1. Download **`humancv.zip`** from the [latest release](https://github.com/mehreensaghar/humancv/releases/latest).
+2. Make sure code execution is on: **Settings > Capabilities > Code execution and file creation** (called *Create and edit files* in the newer layout).
+3. Go to **Customize > Skills**, click **+**, then **Create skill > Upload a skill**, and upload `humancv.zip`.
+   (If your sidebar shows **Plugins** instead, open it, click **Add > Upload plugin** and upload the same file.)
+4. Check that **humancv** appears in your skills list and is switched on.
+
+### Option 2: Claude Code (recommended for developers)
+
+1. Clone the repository into your skills folder:
+
+```bash
+git clone https://github.com/mehreensaghar/humancv.git ~/.claude/skills/humancv
+```
+
+2. Install the rendering tools:
+
+```bash
+cd ~/.claude/skills/humancv
+pip install -r requirements.txt
+python -m playwright install chromium
+```
+
+3. Verify the installation:
+
+```bash
+ls ~/.claude/skills/humancv
+```
+
+You should see `SKILL.md`, `references/`, `assets/`, `scripts/`, `examples/` and `README.md`.
+
+4. Restart Claude Code if it was already running, then type `/skills`. **humancv** should be in the list.
+
+### Option 3: Manual installation
+
+1. Create the skill folder: `mkdir -p ~/.claude/skills/humancv`
+2. Download this repository (Code > Download ZIP) and copy its contents into that folder.
+3. Install the rendering tools as in Option 2, step 2.
+
+> [!NOTE]
+> The skill folder must be named `humancv`, matching the `name` in `SKILL.md`. Claude won't recognise it under another name.
+
+---
+
+## Prerequisites
+
+**Required**
+- Claude with skills enabled (Claude app with code execution on, or Claude Code)
+- Python 3.9+ with `jinja2`, `playwright` and `pypdf` (`pip install -r requirements.txt`)
+- Chromium for PDF rendering (`python -m playwright install chromium`)
+- `poppler-utils` for the ATS checks (`pdftotext`, `pdfinfo`, `pdffonts`)
+  - macOS: `brew install poppler` · Ubuntu/Debian: `sudo apt install poppler-utils` · Windows: `choco install poppler`
+
+In the Claude app, Claude installs the Python packages itself on first use. This needs package downloads allowed in your network settings.
+
+**Optional but recommended**
+- Your **existing CV** (PDF, DOCX or pasted text), or rough notes on your jobs, projects, numbers and tools
+- The **full job description** for each application
+- Web search on, so Claude can look up the company for your cover letter
+- A photo (only for regions that expect one, such as the Gulf or Germany)
+
+No resume library or templates needed. HumanCV builds a **master CV** from whatever you give it the first time and keeps it for later applications.
+
+---
+
 ## Quick start
 
-1. **Download** [`humancv.skill`](https://github.com/mehreensaghar/humancv/releases/latest) from Releases.
-2. **Add it to Claude**: upload the file as a skill in the Claude app, or copy this folder into your Claude skills directory (Claude Code: `~/.claude/skills/`).
-3. **Ask Claude:**
-   > *"Build my CV for a supply chain analyst role in Dubai. Here's my experience: …"*
+### One job
 
-That's it. You get a designed PDF, an ATS-safe PDF, and (if you ask) a matching cover letter.
+1. Ask Claude:
+
+```text
+I want to apply for [Role] at [Company] in [Country]. Here's the job description: [paste]
+Here's my CV: [attach or paste]
+```
+
+2. HumanCV will:
+   1. Build your master CV from what you gave it
+   2. Pick the domain pack for the role and the norms for the country
+   3. Score your current CV and decide: light tailor, heavy rewrite or rebuild (**checkpoint**)
+   4. Show which jobs, projects and bullets it will keep or drop, and ask about gaps (**checkpoint**)
+   5. Write in a human voice, with no invented numbers
+   6. Render a designed PDF, an ATS-safe PDF and (if you asked) a cover letter
+   7. Run the voice and ATS checks and fix anything that fails
+3. Review, then edit in plain words: *"make bullet 2 stronger"*, *"cut to one page"*, *"switch to classic"*. Every edit comes back with a short change log.
+
+### Another job later
+
+```text
+Same master CV. Tailor it for this job: [paste the new job description]
+```
+
+HumanCV reuses everything it already knows and only asks about new gaps.
 
 > [!TIP]
 > Paste the **full job description** and give **real numbers** (team size, money saved, time cut). HumanCV mirrors the job's exact wording and **never invents** numbers. It asks you instead.
@@ -158,31 +247,30 @@ flowchart LR
 
 ---
 
-## What's inside
+## Files
 
-```
-humancv/
-├── SKILL.md                    # Workflow Claude follows
-├── references/
-│   ├── domains/                # 12 domain packs
-│   ├── voice-rules.md          # How to sound human; banned words and patterns
-│   ├── banned-phrases.json     # Machine-readable ban list
-│   ├── scoring.md              # Scorecard + tailor / rewrite / rebuild rules
-│   ├── editing.md              # Master CV, per-job selection, chat edits
-│   ├── formatting-rules.md     # Page, type, layout, dates, regional norms
-│   ├── styles.md               # Style keywords + modifiers
-│   └── content-schema.md       # JSON format the renderer reads
-├── assets/
-│   ├── templates/              # HTML/CSS: 6 styles, CV + cover letter
-│   └── fonts/                  # Bundled open-licence fonts (SIL OFL)
-├── scripts/
-│   ├── render_pdf.py           # content JSON → designed / ATS-safe PDF
-│   ├── scan_phrases.py         # AI-phrase and pattern checker
-│   ├── ats_check.py            # ATS readability checks
-│   └── cv_diff.py              # Change log between two versions
-├── examples/                   # Sample content + rendered PDFs
-└── docs/                       # README images
-```
+**Core**
+- `SKILL.md`: the workflow Claude follows (intake, scoring, selection, writing, rendering, checks, edits)
+- `references/editing.md`: master CV, per-job selection rules, chat edits and change log
+- `references/scoring.md`: the 6-measure scorecard and tailor / rewrite / rebuild rules
+- `references/voice-rules.md` + `banned-phrases.json`: how to sound human, and the ban list
+
+**Knowledge**
+- `references/domains/`: 12 domain packs (keywords, credentials, metrics, section order)
+- `references/formatting-rules.md`: page, type, layout, dates and regional norms
+- `references/styles.md`: style keywords and modifiers
+- `references/content-schema.md`: the JSON format the renderer reads
+
+**Tools**
+- `scripts/render_pdf.py`: content JSON to designed / ATS-safe PDF
+- `scripts/scan_phrases.py`: AI-phrase and pattern checker
+- `scripts/ats_check.py`: ATS readability checks
+- `scripts/cv_diff.py`: change log between two versions
+- `assets/templates/`, `assets/fonts/`: HTML/CSS styles and bundled open-licence fonts
+
+**Docs**
+- `examples/`: sample content and rendered PDFs
+- `CHANGELOG.md`: release history
 
 <details>
 <summary><b>Run the scripts yourself</b></summary>
