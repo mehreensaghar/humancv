@@ -121,7 +121,7 @@ Checks: voice CLEAN · ATS PASS · 1 page, 88% full
 |---|---|---|
 | `classic` | Serif, black and charcoal, centred name | Finance, law, government |
 | `modern` | Inter, one accent colour | Tech, data, business, HR |
-| ⬜ `minimal` | Greys, labels in a left gutter | Senior roles, consulting, product |
+| `minimal` | Greys, labels in a left gutter | Senior roles, consulting, product |
 | `bold` | Colour band behind the name | Marketing, sales, media |
 | `executive` | Serif headings, achievements block, 2 pages | Managers, directors |
 | `ats-safe` | Plain single column, black only | Job-portal uploads |
