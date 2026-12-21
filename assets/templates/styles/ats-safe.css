@@ -1,0 +1,19 @@
+/* ats-safe — plain single column, black only, no rules, no colour, no sidebar, no photo. For job-portal uploads. */
+:root {
+  --accent: #000;
+  --text: #000;
+  --muted: #000;
+  --rule: transparent;
+  --font-body: "Carlito", Calibri, Arial, sans-serif;
+  --size-body: 11pt;
+  --size-head: 12pt;
+  --size-name: 20pt;
+  --lh: 1.25;
+}
+.identity { display: block; }
+.photo { display: none !important; }
+.sec h2 { text-transform: uppercase; font-weight: 700; border: 0; padding: 0; }
+.dates { font-size: var(--size-body); }
+.contact span + span::before, .personal span + span::before { content: " | "; color: #000; }
+li::marker { color: #000; }
+.highlights { background: none; border: 0; padding: 0; }

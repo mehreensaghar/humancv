@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "style": "modern",
+    "paper": "a4",
+    "lang": "en-GB"
+  },
+  "basics": {
+    "name": "Ayesha Khan",
+    "headline": "Supply Chain Analyst · Demand Forecasting and S&OP",
+    "location": "Karachi, Pakistan",
+    "phone": "+92 300 1234567",
+    "email": "ayesha.khan@example.com",
+    "links": [
+      {
+        "url": "https://linkedin.com/in/ayesha-khan-example"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "kind": "text",
+      "title": "Summary",
+      "text": "Supply chain analyst with 3 years in FMCG distribution, focused on demand forecasting and inventory planning. Rebuilt the weekly forecast model that cut stock-outs by 18% across 40 stores. Looking to move into a regional S&OP role."
+    },
+    {
+      "kind": "entries",
+      "title": "Experience",
+      "items": [
+        {
+          "title": "Supply Chain Analyst",
+          "org": "Northgate Foods",
+          "location": "Karachi",
+          "start": "Mar 2024",
+          "end": "Present",
+          "bullets": [
+            "Rebuilt the weekly demand forecast in Python; stock-outs fell 18% across 40 stores in two quarters.",
+            "Cut purchase-order approval time from 5 days to 2 by moving sign-off into Odoo.",
+            "Run the monthly S&OP meeting for sales, finance and warehouse leads.",
+            "Negotiated freight terms with 3 carriers, saving PKR 4.2M a year.",
+            "Built the Power BI dashboard the regional director now uses in every weekly review, replacing four separate Excel files."
+          ]
+        },
+        {
+          "title": "Inventory Planning Associate",
+          "org": "Bluewater Distribution",
+          "location": "Karachi",
+          "start": "Jul 2022",
+          "end": "Feb 2024",
+          "bullets": [
+            "Planned replenishment for 1,200 SKUs across 2 warehouses.",
+            "Raised inventory accuracy from 91% to 98% by setting up weekly cycle counts.",
+            "Trained 6 new planners on the ERP and the exception reports."
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "skills",
+      "title": "Skills",
+      "groups": [
+        {
+          "label": "Planning",
+          "items": [
+            "Demand forecasting",
+            "S&OP",
+            "Inventory optimisation",
+            "Supplier negotiation"
+          ]
+        },
+        {
+          "label": "Tools",
+          "items": [
+            "Odoo",
+            "SAP MM (basic)",
+            "Excel (advanced)",
+            "Power BI",
+            "Python (pandas)"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "certs",
+      "title": "Certifications",
+      "items": [
+        {
+          "name": "Certified Supply Chain Professional (CSCP)",
+          "issuer": "ASCM",
+          "date": "2025"
+        },
+        {
+          "name": "Lean Six Sigma Green Belt",
+          "issuer": "IASSC",
+          "date": "2023"
+        }
+      ]
+    },
+    {
+      "kind": "entries",
+      "title": "Education",
+      "items": [
+        {
+          "title": "BBA, Supply Chain Management",
+          "org": "Institute of Business Administration",
+          "location": "Karachi",
+          "end": "2022"
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "title": "Languages",
+      "items": [
+        "English (fluent)",
+        "Urdu (native)"
+      ]
+    }
+  ],
+  "letter": {
+    "date": "21 December 2026",
+    "recipient": {
+      "name": "Sara Malik",
+      "title": "Head of Planning",
+      "company": "Crescent Retail Group",
+      "location": "Dubai, UAE"
+    },
+    "salutation": "Dear Ms Malik,",
+    "paragraphs": [
+      "Last year our stores ran out of the same five products every Ramadan, and every year we blamed the suppliers. When I rebuilt our weekly forecast to account for the shift in the holiday calendar, stock-outs dropped 18% across 40 stores. Your Regional S&OP Planner role asks for exactly this kind of work across a bigger network, which is why I am applying.",
+      "At Northgate Foods I run the monthly S&OP meeting that brings sales, finance and warehouse leads to one plan. Before that meeting existed, each team worked from its own spreadsheet. I built one Power BI view everyone now uses, moved purchase-order approvals into Odoo, and cut sign-off time from five days to two. I also renegotiated freight terms with three carriers, saving about PKR 4.2M a year. The hardest part was not the model but getting three teams to trust one number. I did that by sharing forecast error every week, including the weeks I got it wrong.",
+      "Crescent's expansion into Oman and Bahrain means demand patterns you can't copy from the UAE. Ramadan timing, school calendars and store formats all shift the curve. I'd like to help build those forecasts from the ground up; I did the same for eleven new store openings in Pakistan, where we had no sales history to start from.",
+      "I can join with one month's notice and am happy to relocate to Dubai. I'd welcome a conversation about the role, and I'm glad to walk you through the forecast model and what I would change in it today."
+    ],
+    "closing": "Kind regards,",
+    "signature": "Ayesha Khan"
+  }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="{{ meta.lang or 'en' }}">
+<head>
+<meta charset="utf-8">
+<title>{{ basics.name }} - CV</title>
+<style>@page { size: {{ page_size }}; margin: {{ margin }}; }</style>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="styles/{{ style }}.css">
+{% if accent %}<style>:root { --accent: {{ accent }}; }</style>{% endif %}
+</head>
+<body class="style-{{ style }}{% if meta.compact %} compact{% endif %}{% if use_sidebar %} has-sidebar{% endif %}">
+
+{% include "_identity.html.j2" %}
+
+{% macro render_section(s) -%}
+<section class="sec sec-{{ s.kind }}{% if s.kind == 'highlights' %} highlights{% endif %}">
+  <h2>{{ s.title }}</h2>
+  <div class="sec-body">
+  {%- if s.kind == 'text' %}
+    <p>{{ s.text }}</p>
+  {%- elif s.kind == 'highlights' %}
+    <ul>{% for b in s['items'] %}<li>{{ b }}</li>{% endfor %}</ul>
+  {%- elif s.kind == 'entries' %}
+    {%- for e in s['items'] %}
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title"><strong>{{ e.title }}</strong>{% if e.org %}<span class="org">, {{ e.org }}</span>{% endif %}{% if e.location %}<span class="loc"> · {{ e.location }}</span>{% endif %}</div>
+        {% if e.start or e.end %}<div class="dates">{{ e.start }}{% if e.start and e.end %} – {% endif %}{{ e.end }}</div>{% endif %}
+      </div>
+      {% if e.subtitle %}<div class="sub">{{ e.subtitle }}</div>{% endif %}
+      {% if e.text %}<p>{{ e.text }}</p>{% endif %}
+      {% if e.bullets %}<ul>{% for b in e.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+    {%- endfor %}
+  {%- elif s.kind == 'skills' %}
+    {%- for g in s.groups %}
+    <div class="skill-group">{% if g.label %}<span class="label">{{ g.label }}: </span>{% endif %}<span class="vals">{{ g['items'] | join(', ') }}</span></div>
+    {%- endfor %}
+  {%- elif s.kind == 'certs' %}
+    <ul class="plain-list">{% for c in s['items'] %}<li class="cert"><strong>{{ c.name }}</strong>{% if c.issuer or c.date %}<span class="meta">, {{ c.issuer }}{% if c.issuer and c.date %}, {% endif %}{{ c.date }}</span>{% endif %}</li>{% endfor %}</ul>
+  {%- elif s.kind == 'list' %}
+    <ul class="plain-list">{% for i in s['items'] %}<li>{{ i }}</li>{% endfor %}</ul>
+  {%- endif %}
+  </div>
+</section>
+{%- endmacro %}
+
+{% if use_sidebar %}
+<div class="layout">
+  <aside class="side">{% for s in side_sections %}{{ render_section(s) }}{% endfor %}</aside>
+  <main>{% for s in main_sections %}{{ render_section(s) }}{% endfor %}</main>
+</div>
+{% else %}
+<main>{% for s in all_sections %}{{ render_section(s) }}{% endfor %}</main>
+{% endif %}
+
+</body>
+</html>
