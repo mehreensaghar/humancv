@@ -11,3 +11,5 @@ All fonts here are licensed under the SIL Open Font License 1.1 (see `OFL.txt`),
 | Lora | The Lora Project Authors (Cyreal) |
 | Poppins | Indian Type Foundry |
 | Carlito | tyPoland Łukasz Dziedzic (metric-compatible with Calibri) |
+
+Fonts are subset to Latin (Basic, Latin-1, Latin Extended-A) plus common punctuation, currency and bullet symbols to keep the skill small. For other scripts, add the full font files and update `assets/templates/fonts.css`.
