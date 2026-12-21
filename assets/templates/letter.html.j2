@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="{{ meta.lang or 'en' }}">
+<head>
+<meta charset="utf-8">
+<title>{{ basics.name }} - Cover Letter</title>
+<style>@page { size: {{ page_size }}; margin: {{ margin }}; }</style>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="styles/{{ style }}.css">
+{% if accent %}<style>:root { --accent: {{ accent }}; }</style>{% endif %}
+</head>
+<body class="style-{{ style }} letter">
+
+{% include "_identity.html.j2" %}
+
+<div class="letter-body">
+  {% if letter.date %}<p class="date">{{ letter.date }}</p>{% endif %}
+  {% if letter.recipient %}<p class="recipient">
+    {%- set r = letter.recipient -%}
+    {% if r.name %}{{ r.name }}<br>{% endif %}
+    {% if r.title %}{{ r.title }}<br>{% endif %}
+    {% if r.company %}{{ r.company }}<br>{% endif %}
+    {% if r.location %}{{ r.location }}{% endif %}
+  </p>{% endif %}
+  <p class="salutation">{{ letter.salutation or 'Dear Hiring Team,' }}</p>
+  {% for p in letter.paragraphs %}<p class="par">{{ p }}</p>{% endfor %}
+  <p class="closing">{{ letter.closing or 'Kind regards,' }}</p>
+  <p class="signature">{{ letter.signature or basics.name }}</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* bold — Poppins headings, Open Sans body, accent band behind the name. Marketing, sales, media, design. */
+:root {
+  --accent: #C2410C;
+  --text: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #e6e0dc;
+  --font-body: "Open Sans", Roboto, Arial, sans-serif;
+  --font-head: "Poppins", Montserrat, Arial, sans-serif;
+  --size-body: 9.5pt;
+  --size-head: 11pt;
+  --size-name: 26pt;
+  --lh: 1.38;
+}
+.identity {
+  background: var(--accent); color: #fff; padding: 14pt 16pt; border-radius: 4pt; margin-bottom: 12pt;
+}
+.identity .name { color: #fff; font-weight: 600; letter-spacing: -0.005em; }
+.identity .headline { color: #fff; opacity: 0.92; font-family: var(--font-head); font-weight: 500; }
+.identity .contact, .identity .personal { color: #fff; opacity: 0.9; }
+.identity .contact span + span::before, .identity .personal span + span::before { color: #fff; opacity: 0.6; }
+.identity .photo { border: 2pt solid #fff; }
+.sec h2 { color: var(--accent); font-weight: 600; border-bottom: 1.5pt solid var(--accent); font-size: 11.5pt; }
+.entry-title strong { font-family: var(--font-head); font-weight: 500; }
+li::marker { color: var(--accent); }
+.layout .side { border-right: 1pt solid var(--rule); padding-right: 12pt; }

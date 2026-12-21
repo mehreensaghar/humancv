@@ -1,0 +1,25 @@
+/* minimal — Source Sans 3, greys only, labels in a left gutter. Senior ICs, consulting, product. */
+:root {
+  --accent: #111;
+  --text: #111;
+  --muted: #6f6f6f;
+  --rule: #e2e2e2;
+  --font-body: "Source Sans 3", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --size-body: 10.5pt;
+  --size-head: 9pt;
+  --size-name: 26pt;
+  --lh: 1.34;
+  --gap-sec: 13pt;
+}
+.name { font-weight: 600; letter-spacing: -0.015em; }
+.headline { color: var(--muted); font-weight: 400; }
+.sec {
+  display: grid; grid-template-columns: 1.15in 1fr; gap: 0 14pt;
+  border-top: 0.5pt solid var(--rule); padding-top: 8pt;
+}
+.sec h2 {
+  border: 0; padding: 0; margin: 1.5pt 0 0;
+  text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; color: var(--muted);
+}
+.entry-title strong { font-weight: 600; }
+li::marker { color: #aaa; }
