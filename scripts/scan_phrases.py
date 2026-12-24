@@ -86,7 +86,17 @@ def scan(text: str, doc_type: str, rules: dict) -> dict:
         n = len(PRONOUN_RE.findall(text))
         if n:
             patterns.append(f"{n} bullet(s) start with I/my/me")
-        bullets = [l for l in text.splitlines() if BULLET_RE.match(l)]
+        bullets, cur = [], None          # join wrapped bullet lines (PDF text breaks bullets across lines)
+        for line in text.splitlines():
+            if BULLET_RE.match(line):
+                cur = line.strip()
+                bullets.append(cur)
+            elif cur is not None and line.strip() and line.startswith((" ", "\t")) and not line.strip().isupper():
+                bullets[-1] = bullets[-1] + " " + line.strip()
+            elif not line.strip():
+                cur = None
+            else:
+                cur = None
         if len(bullets) >= 6:
             lens = [len(b.split()) for b in bullets]
             avg = sum(lens) / len(lens)

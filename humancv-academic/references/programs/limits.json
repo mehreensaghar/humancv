@@ -3,10 +3,22 @@
   "chevening": {
     "unit": "words",
     "essays": {
-      "leadership": {"min": 100, "max": 500},
-      "networking": {"min": 100, "max": 500},
-      "course": {"min": 100, "max": 500},
-      "career": {"min": 100, "max": 500}
+      "leadership": {
+        "min": 100,
+        "max": 500
+      },
+      "networking": {
+        "min": 100,
+        "max": 500
+      },
+      "course": {
+        "min": 100,
+        "max": 500
+      },
+      "career": {
+        "min": 100,
+        "max": 500
+      }
     },
     "no_repeat_across_essays": true,
     "ai_policy": "prohibited",
@@ -15,27 +27,207 @@
   "fulbright-pakistan": {
     "unit": "words",
     "essays": {
-      "personal-statement": {"min": 300, "max": 1000, "note": "Set by form text box; check current USEFP form"},
-      "study-objectives": {"min": 300, "max": 1000, "note": "Do not name specific US universities"}
+      "personal-statement": {
+        "min": 300,
+        "max": 1000,
+        "note": "Set by form text box; check current USEFP form"
+      },
+      "study-objectives": {
+        "min": 300,
+        "max": 1000,
+        "note": "Do not name specific US universities"
+      }
     },
     "forbid_university_names": true,
     "country": "United States"
   },
-  "daad": {"unit": "pages", "essays": {"motivation-letter": {"min": 1, "max": 3}}, "country": "Germany"},
-  "daad-epos": {"unit": "pages", "essays": {"motivation-letter": {"min": 1, "max": 2}}, "same_letter_all_courses": true, "country": "Germany"},
-  "erasmus-glodep": {"unit": "words", "essays": {"motivation-letter": {"max": 500}}},
-  "erasmus-mespom": {"unit": "words", "essays": {"career-goals": {"max": 350}}, "set_points": ["origins of interest", "benefit from MESPOM", "career plans", "special interests", "track preference"]},
-  "erasmus-emle": {"unit": "pages", "essays": {"motivation-letter": {"max": 1}}},
-  "erasmus-generic": {"unit": "pages", "essays": {"motivation-letter": {"max": 1}}, "note": "Use consortium rule"},
-  "commonwealth": {"unit": "words", "essays": {"development-impact": {"min": 350, "max": 500, "note": "Panels say 50-100 words won't persuade; use the full limit"}, "study-plan": {"max": 500}, "personal-statement": {"max": 500}}, "note": "Confirm limits in the current form", "country": "United Kingdom"},
-  "qecs": {"unit": "words", "essays": {"plan-of-study": {"min": 200, "max": 400}}},
-  "mext": {"unit": "pages", "essays": {"research-plan": {"max": 2}}, "country": "Japan"},
-  "gks": {"unit": "pages", "essays": {"personal-statement": {"max": 2}, "study-plan": {"max": 2}}, "no_repeat_across_essays": true, "country": "South Korea"},
-  "turkiye-burslari": {"unit": "chars", "essays": {"letter-of-intent": {"min": 1500, "max": 4000, "note": "Check the portal counter; sources disagree"}}, "country": "Türkiye"},
-  "stipendium-hungaricum": {"unit": "pages", "essays": {"motivation-letter": {"min": 1, "max": 1.5}}, "country": "Hungary"},
-  "hec": {"unit": "pages", "essays": {"sop": {"max": 1}}},
-  "us-sop": {"unit": "pages", "essays": {"sop": {"max": 2}, "personal-history": {"max": 2}}, "country": "United States"},
-  "uk-ps": {"unit": "words", "essays": {"personal-statement": {"max": 1000}}, "country": "United Kingdom"},
-  "phd-proposal": {"unit": "words", "essays": {"proposal": {"min": 1000, "max": 2500, "note": "Department rule wins"}}},
-  "supervisor-email": {"unit": "words", "essays": {"email": {"min": 100, "max": 250}}}
+  "daad": {
+    "unit": "pages",
+    "essays": {
+      "motivation-letter": {
+        "min": 1,
+        "max": 3
+      }
+    },
+    "country": "Germany"
+  },
+  "daad-epos": {
+    "unit": "pages",
+    "essays": {
+      "motivation-letter": {
+        "min": 1,
+        "max": 2
+      }
+    },
+    "same_letter_all_courses": true,
+    "country": "Germany"
+  },
+  "erasmus-glodep": {
+    "unit": "words",
+    "essays": {
+      "motivation-letter": {
+        "max": 500
+      }
+    }
+  },
+  "erasmus-mespom": {
+    "unit": "words",
+    "essays": {
+      "career-goals": {
+        "max": 350
+      }
+    },
+    "set_points": [
+      "origins of interest",
+      "benefit from MESPOM",
+      "career plans",
+      "special interests",
+      "track preference"
+    ]
+  },
+  "erasmus-emle": {
+    "unit": "pages",
+    "essays": {
+      "motivation-letter": {
+        "max": 1
+      }
+    }
+  },
+  "erasmus-generic": {
+    "unit": "pages",
+    "essays": {
+      "motivation-letter": {
+        "max": 1
+      }
+    },
+    "note": "Use consortium rule"
+  },
+  "commonwealth": {
+    "unit": "words",
+    "essays": {
+      "development-impact": {
+        "min": 350,
+        "max": 500,
+        "note": "Panels say 50-100 words won't persuade; use the full limit"
+      },
+      "study-plan": {
+        "max": 500
+      },
+      "personal-statement": {
+        "max": 500
+      }
+    },
+    "note": "Confirm limits in the current form",
+    "country": "United Kingdom"
+  },
+  "qecs": {
+    "unit": "words",
+    "essays": {
+      "plan-of-study": {
+        "min": 200,
+        "max": 400
+      }
+    }
+  },
+  "mext": {
+    "unit": "pages",
+    "essays": {
+      "research-plan": {
+        "max": 2
+      }
+    },
+    "country": "Japan"
+  },
+  "gks": {
+    "unit": "pages",
+    "essays": {
+      "personal-statement": {
+        "max": 2
+      },
+      "study-plan": {
+        "max": 2
+      }
+    },
+    "no_repeat_across_essays": true,
+    "country": "South Korea"
+  },
+  "turkiye-burslari": {
+    "unit": "chars",
+    "essays": {
+      "letter-of-intent": {
+        "min": 1500,
+        "max": 4000,
+        "note": "Check the portal counter; sources disagree"
+      }
+    },
+    "country": "Türkiye"
+  },
+  "stipendium-hungaricum": {
+    "unit": "pages",
+    "essays": {
+      "motivation-letter": {
+        "min": 1,
+        "max": 1.5
+      }
+    },
+    "country": "Hungary"
+  },
+  "hec": {
+    "unit": "pages",
+    "essays": {
+      "sop": {
+        "max": 1
+      }
+    }
+  },
+  "us-sop": {
+    "unit": "pages",
+    "essays": {
+      "sop": {
+        "max": 2
+      },
+      "personal-history": {
+        "max": 2
+      }
+    },
+    "country": "United States"
+  },
+  "uk-ps": {
+    "unit": "words",
+    "essays": {
+      "personal-statement": {
+        "max": 1000
+      }
+    },
+    "country": "United Kingdom"
+  },
+  "phd-proposal": {
+    "unit": "words",
+    "essays": {
+      "proposal": {
+        "min": 1000,
+        "max": 2500,
+        "note": "Department rule wins"
+      }
+    }
+  },
+  "supervisor-email": {
+    "unit": "words",
+    "essays": {
+      "email": {
+        "min": 100,
+        "max": 250
+      }
+    }
+  },
+  "eu-ml": {
+    "unit": "pages",
+    "essays": {
+      "motivation-letter": {
+        "min": 0.6,
+        "max": 1,
+        "note": "Typical EU university letter; follow the university's rule"
+      }
+    }
+  }
 }
