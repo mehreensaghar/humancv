@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0 (2026-12-24)
+## v1.1.0 — 2026-12-24
 - New skill **humancv-academic**: SOPs, personal statements, motivation letters, scholarship essays, PhD proposals, supervisor emails, academic CVs
 - 14 programme packs with checked dates and sources; `limits.json` for numeric rules
 - Story bank, refine-first workflow, academic voice rules, what-wins checklist
