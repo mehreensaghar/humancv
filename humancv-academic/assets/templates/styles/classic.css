@@ -1,0 +1,25 @@
+/* classic — serif, black and charcoal only. Finance, law, government, banking. */
+:root {
+  --accent: #222;
+  --text: #111;
+  --muted: #444;
+  --rule: #222;
+  --font-body: "Gelasio", Georgia, "Caladea", serif;
+  --font-head: "Gelasio", Georgia, serif;
+  --size-body: 10.5pt;
+  --size-head: 11pt;
+  --size-name: 22pt;
+  --lh: 1.28;
+}
+.identity { display: block; text-align: center; margin-bottom: 8pt; }
+.identity .photo { display: block; margin: 0 auto 6pt; }
+.name { font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.headline { color: var(--muted); font-style: italic; }
+.contact span + span::before, .personal span + span::before { color: var(--muted); }
+.sec h2 {
+  font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.05em;
+  font-weight: 700; font-size: 12pt; border-bottom: 0.6pt solid var(--rule);
+}
+.entry-title strong { font-weight: 700; }
+.dates { color: var(--text); font-size: var(--size-body); }
+li::marker { color: var(--text); }

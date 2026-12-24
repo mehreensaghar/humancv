@@ -1,0 +1,14 @@
+{# Shared identity block: name + contact in the page BODY (ATS-safe). #}
+<div class="identity">
+  {% if show_photo %}<img class="photo" src="{{ basics.photo }}" alt="">{% endif %}
+  <div class="who">
+    <h1 class="name">{{ basics.name }}</h1>
+    {% if basics.headline %}<p class="headline">{{ basics.headline }}</p>{% endif %}
+    <p class="contact">
+      {%- for c in contact_items %}<span>{% if c.url %}<a href="{{ c.url }}">{{ c.text }}</a>{% else %}{{ c.text }}{% endif %}</span>{% endfor -%}
+    </p>
+    {% if basics.personal %}<p class="personal">
+      {%- for p in basics.personal %}<span>{{ p.label }}: {{ p.value }}</span>{% endfor -%}
+    </p>{% endif %}
+  </div>
+</div>

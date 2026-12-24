@@ -302,6 +302,22 @@ Use fictional people or fully anonymised CVs only.
 
 ---
 
+## HumanCV Academic (beta)
+
+A second skill in this repo, in [`humancv-academic/`](humancv-academic/), for **university and scholarship applications**: statements of purpose, personal statements, motivation letters, scholarship essays, PhD research proposals, supervisor emails and academic CVs.
+
+- **Programme packs** built from official guidance and reader feedback: Chevening, Fulbright (Pakistan), DAAD and EPOS, Erasmus Mundus (per consortium), Commonwealth and QECS, MEXT, GKS, Türkiye Bursları, Stipendium Hungaricum, HEC, US SOPs, UK/EU master's, PhD proposals, supervisor emails.
+- **Refine-first:** works from your draft and your stories, keeps your voice, never invents facts. Flags programmes that prohibit AI-generated answers.
+- **Story bank:** tell it your experiences once; it picks one main story per essay and never repeats a story within an application.
+- **`essay_check.py`:** word, character and page limits per programme, banned clichés ("since childhood", "esteemed university", "help my country"), repeated sentences across essays, a leftover wrong country or university, and university names in Fulbright study objectives.
+
+Install it the same way as HumanCV, using the `humancv-academic` folder (or `humancv-academic.zip` from Releases).
+
+> [!IMPORTANT]
+> Prompts and limits change every cycle. Each pack shows the date it was checked; always confirm on the programme's official page.
+
+---
+
 ## Contributing
 
 The most useful contribution is a **real CV or cover letter that got an interview**. Remove all personal details, then open a PR into `examples/` with the job description (or a summary) and the outcome. New banned phrases, domain packs and regional notes are welcome too.
