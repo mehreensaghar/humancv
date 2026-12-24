@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased (academic branch)
+- New skill **humancv-academic**: SOPs, personal statements, motivation letters, scholarship essays, PhD proposals, supervisor emails, academic CVs
+- 14 programme packs with checked dates and sources; `limits.json` for numeric rules
+- Story bank, refine-first workflow, academic voice rules, what-wins checklist
+- `essay_check.py`: limits, banned clichés, cross-essay repetition, wrong-name and university-name checks
+
 ## v1.0.0 — 2026-12-21
 First public release.
 

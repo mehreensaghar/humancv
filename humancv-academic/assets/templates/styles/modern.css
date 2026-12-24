@@ -1,0 +1,21 @@
+/* modern — Inter, one accent colour. Tech, data, business, ops, HR. */
+:root {
+  --text: #1b1f24;
+  --muted: #5b6470;
+  --rule: #d9dee4;
+  --font-body: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  --size-body: 9.75pt;
+  --size-head: 10.5pt;
+  --size-name: 24pt;
+  --lh: 1.36;
+}
+.name { color: var(--accent); }
+.headline { color: var(--text); font-weight: 500; }
+.sec h2 {
+  color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em;
+  font-size: 9.5pt; font-weight: 700; border-bottom: 1pt solid var(--accent);
+}
+.entry-title strong { font-weight: 600; }
+li::marker { color: var(--accent); }
+.layout .side { background: color-mix(in srgb, var(--accent) 6%, white); padding: 10pt 10pt 12pt; border-radius: 3pt; align-self: start; }
+.layout .side .sec h2 { border-bottom-width: 0.75pt; }

@@ -1,0 +1,5 @@
+In August 2025, floods displaced 60,000 people in my district, and the relief office tracked supplies for 40 camps on paper. Nobody had asked me to fix it; I was a junior data analyst at a local NGO. I sketched a shared tracking sheet, took it to the district officer, and asked for one week to prove it worked.
+
+He agreed on one condition: his own staff had to be able to run it. I trained twelve volunteers in two evenings, set up a fifteen-minute call each morning, and published a dashboard the officer could read on his phone. When two camp coordinators refused to switch, I spent a day at their camps, entered their paper records myself, and showed them their shortages on the screen. They switched the next morning.
+
+Within three weeks, duplicate deliveries fell from about 30% to under 5%, and the office adopted the system for the 2026 monsoon plan. I learned that influence came from making the officer's job easier, not from my title. I want to build that skill at policy level, which is why I am applying for an MSc in Public Policy.

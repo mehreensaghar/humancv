@@ -1,0 +1,35 @@
+/* Bundled OFL fonts (static TrueType so PDFs embed real TrueType, not Type 3). Paths relative to assets/templates/ */
+@font-face { font-family: "Gelasio"; src: url("../fonts/Gelasio-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Gelasio"; src: url("../fonts/Gelasio-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Gelasio"; src: url("../fonts/Gelasio-SemiBold.ttf"); font-weight: 500 600; }
+@font-face { font-family: "Gelasio"; src: url("../fonts/Gelasio-Bold.ttf"); font-weight: 700; }
+
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Bold.ttf"); font-weight: 700; }
+
+@font-face { font-family: "Source Sans 3"; src: url("../fonts/SourceSans3-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Source Sans 3"; src: url("../fonts/SourceSans3-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Source Sans 3"; src: url("../fonts/SourceSans3-SemiBold.ttf"); font-weight: 500 600; }
+@font-face { font-family: "Source Sans 3"; src: url("../fonts/SourceSans3-Bold.ttf"); font-weight: 700; }
+
+@font-face { font-family: "Open Sans"; src: url("../fonts/OpenSans-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Open Sans"; src: url("../fonts/OpenSans-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Open Sans"; src: url("../fonts/OpenSans-SemiBold.ttf"); font-weight: 500 600; }
+@font-face { font-family: "Open Sans"; src: url("../fonts/OpenSans-Bold.ttf"); font-weight: 700; }
+
+@font-face { font-family: "Lora"; src: url("../fonts/Lora-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Lora"; src: url("../fonts/Lora-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Lora"; src: url("../fonts/Lora-SemiBold.ttf"); font-weight: 500 600; }
+@font-face { font-family: "Lora"; src: url("../fonts/Lora-Bold.ttf"); font-weight: 700; }
+
+@font-face { font-family: "Poppins"; src: url("../fonts/Poppins-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Poppins"; src: url("../fonts/Poppins-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Poppins"; src: url("../fonts/Poppins-Bold.ttf"); font-weight: 600 700; }
+
+@font-face { font-family: "Carlito"; src: url("../fonts/Carlito-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Carlito"; src: url("../fonts/Carlito-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Carlito"; src: url("../fonts/Carlito-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: "Carlito"; src: url("../fonts/Carlito-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
