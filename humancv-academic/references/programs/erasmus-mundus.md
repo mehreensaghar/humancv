@@ -34,3 +34,8 @@ Answers set points · programme-specific (mobility, modules, partners) · eviden
 
 ## Sources
 gradpilot.com Erasmus Mundus consortium rules (checked against consortium calls) · EEAS/EMA tips PDF · education.ec.europa.eu motivation letter tips · scholar accounts (erasmuscatalogue.com, LinkedIn)
+
+## IPCVai (Image Processing, Computer Vision and AI), checked 2026-12-24
+- Motivation letter: max 1000 words. Must cover reasons for choosing IPCV as a field and IPCVai as a programme (ipcv.eu FAQ and How to Apply).
+- Mobility, per third-party listings: S1 PPKE Budapest (foundations), S2 UAM Madrid (e.g. Vision for Multiple or Moving Cameras), S3 Bordeaux (e.g. Explainable AI, Acquisition, Reconstruction and Medical Imaging). Check course names on ipcv.eu.
+- Word counters differ (a token like "16×16" or "0.967" can count as 1 or 2), so stay at 950 or fewer.

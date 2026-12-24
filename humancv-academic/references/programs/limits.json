@@ -229,5 +229,16 @@
         "note": "Typical EU university letter; follow the university's rule"
       }
     }
+  },
+  "ipcvai": {
+    "unit": "words",
+    "country": null,
+    "essays": {
+      "motivation-letter": {
+        "min": 600,
+        "max": 1000,
+        "note": "IPCVai FAQ: must give reasons for choosing IPCV as a field and IPCVai as a programme. Path: S1 PPKE Budapest, S2 UAM Madrid, S3 Bordeaux. Aim for 950 or fewer so any word counter stays under 1000."
+      }
+    }
   }
 }
