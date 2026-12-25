@@ -3,7 +3,7 @@
 <p align="center"><i>ATS-ready CVs and cover letters, made in Claude. Edit them endlessly. No AI slop.</i></p>
 
 <p align="center">
-  <a href="https://github.com/mehreensaghar/humancv/releases"><img src="https://img.shields.io/badge/version-1.0.0-87A96B?style=for-the-badge" alt="version 1.0.0"></a>
+  <a href="https://github.com/mehreensaghar/humancv/releases"><img src="https://img.shields.io/badge/version-1.1.0-87A96B?style=for-the-badge" alt="version 1.1.0"></a>
   <img src="https://img.shields.io/badge/Claude-Skill-E8A0BF?style=for-the-badge" alt="Claude skill">
   <img src="https://img.shields.io/badge/ATS-checked-9CAF88?style=for-the-badge" alt="ATS checked">
   <img src="https://img.shields.io/badge/AI%20slop-0-F4C2D7?style=for-the-badge&labelColor=6B8E5A" alt="AI slop: 0">
@@ -61,7 +61,7 @@ lets you <b>edit it as many times as you want</b> just by asking, and <b>blocks 
 
 ### Option 1: Claude app (claude.ai or desktop)
 
-1. Download **`humancv.zip`** from the [latest release](https://github.com/mehreensaghar/humancv/releases/latest).
+1. Download **[`humancv.zip`](https://github.com/mehreensaghar/humancv/releases/download/v1.1.0/humancv.zip)**.
 2. Make sure code execution is on: **Settings > Capabilities > Code execution and file creation** (called *Create and edit files* in the newer layout).
 3. Go to **Customize > Skills**, click **+**, then **Create skill > Upload a skill**, and upload `humancv.zip`.
    (If your sidebar shows **Plugins** instead, open it, click **Add > Upload plugin** and upload the same file.)
@@ -69,7 +69,13 @@ lets you <b>edit it as many times as you want</b> just by asking, and <b>blocks 
 
 ### Option 2: Claude Code (recommended for developers)
 
-1. Clone the repository into your skills folder:
+1. Install with one command:
+
+```bash
+npx skills add mehreensaghar/humancv -g -a claude-code
+```
+
+   Or clone the repository into your skills folder:
 
 ```bash
 git clone https://github.com/mehreensaghar/humancv.git ~/.claude/skills/humancv
@@ -311,7 +317,11 @@ A second skill in this repo, in [`humancv-academic/`](humancv-academic/), for **
 - **Story bank:** tell it your experiences once; it picks one main story per essay and never repeats a story within an application.
 - **`essay_check.py`:** word, character and page limits per programme, banned clichés ("since childhood", "esteemed university", "help my country"), repeated sentences across essays, a leftover wrong country or university, and university names in Fulbright study objectives.
 
-Install it the same way as HumanCV, using the `humancv-academic` folder (or `humancv-academic.zip` from Releases).
+Install it in the Claude app with [`humancv-academic.zip`](https://github.com/mehreensaghar/humancv/releases/download/v1.1.0/humancv-academic.zip), or in Claude Code with:
+
+```bash
+npx skills add mehreensaghar/humancv --full-depth --skill humancv-academic -g -a claude-code
+```
 
 > [!IMPORTANT]
 > Prompts and limits change every cycle. Each pack shows the date it was checked; always confirm on the programme's official page.
@@ -324,6 +334,10 @@ The most useful contribution is a **real CV or cover letter that got an intervie
 
 > [!WARNING]
 > Never commit real names, phone numbers, emails, ID numbers or employer-confidential figures.
+
+## More from me
+
+[Kinetik](https://github.com/mehreensaghar/kinetik): a Claude skill that turns an idea or your clips into a finished 9:16 reel.
 
 ## Credits
 
