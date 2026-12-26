@@ -61,7 +61,7 @@ lets you <b>edit it as many times as you want</b> just by asking, and <b>blocks 
 
 ### Option 1: Claude app (claude.ai or desktop)
 
-1. Download **[`humancv.zip`](https://github.com/mehreensaghar/humancv/releases/download/v1.1.0/humancv.zip)**.
+1. Download **[`humancv.zip`](https://github.com/mehreensaghar/humancv/releases/download/v1.0.0/humancv.zip)**.
 2. Make sure code execution is on: **Settings > Capabilities > Code execution and file creation** (called *Create and edit files* in the newer layout).
 3. Go to **Customize > Skills**, click **+**, then **Create skill > Upload a skill**, and upload `humancv.zip`.
    (If your sidebar shows **Plugins** instead, open it, click **Add > Upload plugin** and upload the same file.)
